@@ -1,4 +1,4 @@
-// Exemple Go — types, storage, mots-clés, fonctions, chaînes
+// Go example — types, storage, keywords, functions, strings
 package main
 
 import (
@@ -8,7 +8,7 @@ import (
 
 const MaxRetries = 3
 
-// Role est un type énuméré simple.
+// Role is a simple enumerated type.
 type Role string
 
 const (
@@ -17,7 +17,7 @@ const (
 	RoleViewer Role = "viewer"
 )
 
-// User représente un utilisateur du système.
+// User represents a user of the system.
 type User struct {
 	ID    int
 	Name  string
@@ -38,7 +38,7 @@ func greet(u *User) string {
 	for _, r := range u.Roles {
 		roles = append(roles, string(r))
 	}
-	return fmt.Sprintf("Bonjour %s, rôles : %s", u.Name, strings.Join(roles, ", "))
+	return fmt.Sprintf("Hello %s, roles: %s", u.Name, strings.Join(roles, ", "))
 }
 
 func main() {

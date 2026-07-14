@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Exemple Shell — variables, chaînes, mots-clés, fonctions
+# Shell example — variables, strings, keywords, functions
 set -euo pipefail
 
 readonly APP_NAME="half-moon"
@@ -13,15 +13,15 @@ log() {
 }
 
 build() {
-  log INFO "Compilation de ${APP_NAME}…"
+  log INFO "Building ${APP_NAME}…"
   for attempt in $(seq 1 "$MAX_RETRIES"); do
     if npm run build --silent; then
-      log OK "Build réussi (tentative ${attempt})"
+      log OK "Build succeeded (attempt ${attempt})"
       return 0
     fi
-    log WARN "Échec, nouvelle tentative…"
+    log WARN "Failed, retrying…"
   done
-  log ERROR "Build impossible après ${MAX_RETRIES} tentatives"
+  log ERROR "Build failed after ${MAX_RETRIES} attempts"
   return 1
 }
 
@@ -29,4 +29,4 @@ if [[ ! -d "$BUILD_DIR" ]]; then
   mkdir -p "$BUILD_DIR"
 fi
 
-build && log DONE "Déployé dans ${BUILD_DIR}"
+build && log DONE "Deployed to ${BUILD_DIR}"

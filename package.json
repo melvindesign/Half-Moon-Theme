@@ -22,7 +22,7 @@
       }
     ]
   },
-  "description": "Half-Moon pour VS Code : Dark Moon (fonds noirs profonds, accent orange) et Light Moon (variante claire).",
+  "description": "Half-Moon for VS Code: Dark Moon (deep black backgrounds, orange accent) and Light Moon (light variant).",
   "displayName": "Half-Moon",
   "engines": {
     "vscode": "^1.0.0"

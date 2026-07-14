@@ -1,0 +1,8 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Half-Moon logo">
+  <!-- Left half (dark) -->
+  <path d="M64 12 A52 52 0 0 0 64 116 Z" fill="#0A0A0C"/>
+  <!-- Right half (light) -->
+  <path d="M64 12 A52 52 0 0 1 64 116 Z" fill="#FCFCFC"/>
+  <!-- Accent ring: visible in both light and dark -->
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#F76B15" stroke-width="4"/>
+</svg>

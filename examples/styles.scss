@@ -1,4 +1,4 @@
-// Exemple SCSS — sélecteurs, propriétés, variables, sélecteur parent, pseudo-classes
+// SCSS example — selectors, properties, variables, parent selector, pseudo-classes
 $color-orange: #f76b15;
 $color-text: #202020;
 $radius: 8px;
@@ -15,7 +15,7 @@ $radius: 8px;
   gap: 12px;
   color: $color-text;
 
-  // Sélecteur parent &
+  // Parent selector &
   &.is-sticky {
     position: sticky;
     top: 0;
@@ -36,7 +36,7 @@ $radius: 8px;
   }
 }
 
-// Sélecteur d'attribut
+// Attribute selector
 input[type="email"] {
   @include card(12px);
 

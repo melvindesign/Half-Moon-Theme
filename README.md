@@ -1,94 +1,110 @@
 # Half-Moon
 
-Un couple de thèmes pour Visual Studio Code, dérivé de [Dracula](https://draculatheme.com),
-avec des fonds en couches et un accent orange chaud (`#F76B15`).
+A pair of themes for Visual Studio Code, derived from [Dracula](https://draculatheme.com),
+with layered backgrounds and a warm orange accent (`#F76B15`).
 
-- **Dark Moon** — fonds noirs profonds en couches (l'éditeur est le plus sombre, le chrome
-  remonte d'un cran) pour une interface qui s'efface au profit du code.
-- **Light Moon** — la même structure inversée en clair, avec une syntaxe adaptée pour rester
-  lisible sur fond blanc.
+- **Dark Moon** — deep, layered black backgrounds (the editor is the darkest, the chrome
+  steps up a notch) for an interface that fades away in favor of the code.
+- **Light Moon** — the same structure inverted for light mode, with a syntax palette adapted
+  to stay readable on a white background.
 
-## Aperçu
+## Preview
 
-> _Ajoutez ici une capture d'écran (`images/screenshot.png`) une fois le thème installé._
+### Dark Moon
+
+![Dark Moon](images/dark-moon.png)
+
+### Light Moon
+
+![Light Moon](images/light-moon.png)
 
 ## Installation
 
-### Depuis les sources (développement)
+### From source (development)
 
-1. Clonez ce dépôt.
-2. Créez un lien symbolique vers le dossier des extensions VS Code :
+1. Clone this repository.
+2. Create a symbolic link to the VS Code extensions folder:
 
    ```bash
    ln -s "$(pwd)" ~/.vscode/extensions/melvin.half-moon-1.0.0
    ```
 
-3. Rechargez VS Code (`Cmd/Ctrl+Shift+P` → **Developer: Reload Window**).
-4. Sélectionnez le thème : `Cmd/Ctrl+K Cmd/Ctrl+T` → **Dark Moon** ou **Light Moon**.
+3. Reload VS Code (`Cmd/Ctrl+Shift+P` → **Developer: Reload Window**).
+4. Select the theme: `Cmd/Ctrl+K Cmd/Ctrl+T` → **Dark Moon** or **Light Moon**.
 
-### Empaqueter un `.vsix`
+### Package a `.vsix`
 
 ```bash
 npm install -g @vscode/vsce
 vsce package
 ```
 
-Puis dans VS Code : **Extensions → ... → Install from VSIX...**
+Then in VS Code: **Extensions → ... → Install from VSIX...**
 
 ## Palette
 
-Les deux thèmes partagent la même structure : les mêmes codes couleur sont réutilisés aux
-mêmes niveaux d'interface (éditeur, chrome, widgets, survols), et un accent orange unique
-sert aux indicateurs, borders actifs, focus et badges.
+Both themes share the same structure: the same color codes are reused at the same interface
+levels (editor, chrome, widgets, hovers), and a single orange accent is used for indicators,
+active borders, focus states, and badges.
 
-### Fonds — Dark Moon
+### Backgrounds — Dark Moon
 
-| Niveau                          | Couleur   |
-| ------------------------------- | --------- |
-| Éditeur (le plus profond)       | `#0A0A0C` |
-| Chrome (barre latérale, statut) | `#0C0C0F` |
-| Widgets / menus                 | `#17171C` |
-| Survols / ligne active          | `#1D1D22` |
-| Bordures                        | `#191A21` |
+| Level                          | Color     |
+| ------------------------------ | --------- |
+| Editor (deepest)               | `#0A0A0C` |
+| Chrome (sidebar, status bar)   | `#0C0C0F` |
+| Widgets / menus                | `#17171C` |
+| Hovers / active line           | `#1D1D22` |
+| Borders                        | `#191A21` |
 
-### Fonds — Light Moon
+### Backgrounds — Light Moon
 
-| Niveau                          | Couleur   |
-| ------------------------------- | --------- |
-| Éditeur (focal)                 | `#FCFCFC` |
-| Chrome (barre latérale, statut) | `#F9F9F9` |
-| Widgets / menus                 | `#F9F9F9` |
-| Survols / ligne active          | `#ECECEF` |
-| Bordures                        | `#D9D9D9` |
+| Level                          | Color     |
+| ------------------------------ | --------- |
+| Editor (focal)                 | `#FCFCFC` |
+| Chrome (sidebar, status bar)   | `#F9F9F9` |
+| Widgets / menus                | `#F9F9F9` |
+| Hovers / active line           | `#ECECEF` |
+| Borders                        | `#D9D9D9` |
 
-### Syntaxe
+### Syntax
 
-Les deux thèmes partagent une palette de syntaxe **parallèle** : chaque rôle a sa teinte
-sombre et sa teinte claire équivalente, pour un contraste homogène d'un mode à l'autre.
+Both themes share a **parallel** syntax palette: each role has its dark hue and an equivalent
+light hue, for consistent contrast from one mode to the other.
 
-| Rôle                          | Dark Moon | Light Moon |
+| Role                          | Dark Moon | Light Moon |
 | ----------------------------- | --------- | ---------- |
-| Texte, variables, ponctuation | `#EEEEEE` | `#202020`  |
-| Commentaires                  | `#B4B4B4` | `#646464`  |
-| Mots-clés, balises, storage   | `#FF8DCC` | `#C2298A`  |
-| Types, classes, liens         | `#75C7F0` | `#00749E`  |
-| Fonctions, attributs          | `#3DD68C` | `#218358`  |
-| Chaînes                       | `#FFCA16` | `#AB6400`  |
-| Constantes, `this`            | `#D19DFF` | `#8145B5`  |
-| Paramètres, valeurs modifiées | `#FFA057` | `#CC4E00`  |
-| Erreurs, suppressions         | `#FF9592` | `#CE2C31`  |
+| Text, variables, punctuation  | `#EEEEEE` | `#202020`  |
+| Comments                      | `#B4B4B4` | `#646464`  |
+| Keywords, tags, storage       | `#FF8DCC` | `#C2298A`  |
+| Types, classes, links         | `#75C7F0` | `#00749E`  |
+| Functions, attributes         | `#3DD68C` | `#218358`  |
+| Strings                       | `#FFCA16` | `#AB6400`  |
+| Constants, `this`             | `#D19DFF` | `#8145B5`  |
+| Parameters, modified values   | `#FFA057` | `#CC4E00`  |
+| Errors, deletions             | `#FF9592` | `#CE2C31`  |
 
-Le dossier [`exemples/`](exemples/) contient des fichiers dans plusieurs langages pour
-visualiser ces couleurs en contexte ; voir [`exemples/legende.md`](exemples/legende.md).
+The [`examples/`](examples/) folder contains files in several languages to see these colors
+in context; see [`examples/legend.md`](examples/legend.md).
 
-## Crédits
+## Credits
 
-Ces thèmes sont dérivés de **[Dracula](https://github.com/dracula/visual-studio-code)** par
-Zeno Rocha et ses contributeurs, sous licence MIT. Un immense merci à eux : Half-Moon
-n'existerait pas sans leur travail. Half-Moon reprend la structure de scopes de Dracula, mais
-applique sa propre palette de syntaxe ainsi que ses propres fonds et son accent.
+These themes are derived from **[Dracula](https://github.com/dracula/visual-studio-code)** by
+Zeno Rocha and its contributors, under the MIT license. Huge thanks to them: Half-Moon
+wouldn't exist without their work. Half-Moon reuses Dracula's scope structure, but applies its
+own syntax palette as well as its own backgrounds and accent.
 
-## Licence
+The syntax palette and accent are built on **[Radix Colors](https://www.radix-ui.com/colors)**
+by [WorkOS](https://workos.com) (Radix UI), under the MIT license — color scales designed for
+accessibility and contrast, available in both light and dark modes.
 
-[MIT](LICENSE) © 2026 Melvin Ensellem. Inclut des portions de Dracula, © 2016 Dracula Theme
-(MIT), voir [LICENSE](LICENSE).
+Half-Moon is also inspired by **[GitHub Dark 2026](https://github.com)**, whose approach to
+deep layered backgrounds influenced the interface structure of both themes.
+
+## License
+
+[MIT](LICENSE) © 2026 Melvin Ensellem.
+
+Half-Moon includes portions of **Dracula** (© 2016 Dracula Theme, MIT) and color values from
+**Radix Colors** (© WorkOS, MIT). GitHub Dark 2026 is cited as inspiration only — no code or
+assets are reused from it. See [LICENSE](LICENSE) for the full text of third-party licenses.

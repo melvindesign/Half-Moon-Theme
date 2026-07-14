@@ -1,10 +1,10 @@
-// Exemple TypeScript — mots-clés, types, fonctions, chaînes, constantes, regexp
+// TypeScript example — keywords, types, functions, strings, constants, regexp
 import { Component, type ReactNode } from "framework";
 
 /**
- * Représente un utilisateur du système.
- * @param id  Identifiant unique
- * @param name  Nom affiché
+ * Represents a user of the system.
+ * @param id  Unique identifier
+ * @param name  Display name
  */
 interface User<T = string> {
   readonly id: number;
@@ -14,7 +14,7 @@ interface User<T = string> {
 
 type Role = "admin" | "editor" | "viewer";
 
-const MAX_RETRIES = 3; // constante
+const MAX_RETRIES = 3; // constant
 const EMAIL_PATTERN = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
 
 @Component({ selector: "app-user" })
@@ -28,7 +28,7 @@ export class UserService {
 
     const response = await fetch(`/api/users/${id}`);
     if (!response.ok) {
-      throw new Error(`Requête échouée : ${response.status}`);
+      throw new Error(`Request failed: ${response.status}`);
     }
 
     const user = (await response.json()) as User;
@@ -40,4 +40,4 @@ export class UserService {
 }
 
 // Template literal + interpolation
-const greeting = (u: User) => `Bonjour ${u.name}, vous avez ${u.roles.length} rôle(s).`;
+const greeting = (u: User) => `Hello ${u.name}, you have ${u.roles.length} role(s).`;

@@ -1,4 +1,4 @@
-# Exemple YAML — clés, valeurs, ancres, alias, dates
+# YAML example — keys, values, anchors, aliases, dates
 version: "3.9"
 
 x-defaults: &defaults
