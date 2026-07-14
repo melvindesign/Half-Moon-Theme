@@ -1,0 +1,45 @@
+{
+  "name": "xaden",
+  "displayName": "Xaden",
+  "description": "Thème sombre pour VS Code : Dracula avec des fonds noirs profonds.",
+  "version": "1.0.0",
+  "publisher": "melvin",
+  "license": "MIT",
+  "author": {
+    "name": "Melvin Ensellem"
+  },
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "dark theme",
+    "dracula",
+    "color-theme"
+  ],
+  "galleryBanner": {
+    "color": "#0D0D0D",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/melvindesign/xaden-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/melvindesign/xaden-theme/issues"
+  },
+  "homepage": "https://github.com/melvindesign/xaden-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Xaden",
+        "uiTheme": "vs-dark",
+        "path": "./themes/xaden-color-theme.json"
+      }
+    ]
+  }
+}
