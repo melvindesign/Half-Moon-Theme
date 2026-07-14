@@ -2,5 +2,8 @@
 .gitignore
 .vscodeignore
 node_modules/**
+examples/**
+images/logo.svg
 *.vsix
 .DS_Store
+**/.DS_Store
