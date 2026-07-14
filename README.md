@@ -103,7 +103,7 @@ deep layered backgrounds influenced the interface structure of both themes.
 
 ## License
 
-[MIT](LICENSE) © 2026 Melvin Ensellem.
+[MIT](LICENSE) © 2026 Melvin.Design.
 
 Half-Moon includes portions of **Dracula** (© 2016 Dracula Theme, MIT) and color values from
 **Radix Colors** (© WorkOS, MIT). GitHub Dark 2026 is cited as inspiration only — no code or
