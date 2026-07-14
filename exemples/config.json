@@ -1,0 +1,18 @@
+{
+  "name": "half-moon",
+  "version": "1.1.0",
+  "private": false,
+  "theme": {
+    "variants": ["Dark Moon", "Light Moon"],
+    "autoDetect": true,
+    "accent": "#F76B15",
+    "contrastRatio": 4.5
+  },
+  "features": {
+    "semanticHighlighting": true,
+    "bracketPairColorization": true,
+    "italicComments": false
+  },
+  "supportedLanguages": ["typescript", "python", "go", "html", "scss"],
+  "maintainer": null
+}

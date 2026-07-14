@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- Exemple HTML — balises, attributs, valeurs -->
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Half-Moon — Démo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-theme="light">
+      <h1 id="title">Half-Moon</h1>
+      <nav aria-label="Navigation principale">
+        <a href="#dark" class="nav-link active">Dark Moon</a>
+        <a href="#light" class="nav-link">Light Moon</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <p>Un thème clair &amp; sombre pour <strong>VS&nbsp;Code</strong>.</p>
+        <button type="button" onclick="toggleTheme()">Changer de thème</button>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

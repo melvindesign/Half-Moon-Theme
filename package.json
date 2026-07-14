@@ -1,45 +1,53 @@
 {
-  "name": "xaden",
-  "displayName": "Xaden",
-  "description": "Thème sombre pour VS Code : Dracula avec des fonds noirs profonds.",
-  "version": "1.0.0",
-  "publisher": "melvin",
-  "license": "MIT",
   "author": {
     "name": "Melvin Ensellem"
   },
-  "engines": {
-    "vscode": "^1.0.0"
+  "bugs": {
+    "url": "https://github.com/melvindesign/half-moon-theme/issues"
   },
   "categories": [
     "Themes"
   ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Moon",
+        "path": "./themes/dark-moon-color-theme.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Light Moon",
+        "path": "./themes/light-moon-color-theme.json",
+        "uiTheme": "vs"
+      }
+    ]
+  },
+  "description": "Half-Moon pour VS Code : Dark Moon (fonds noirs profonds, accent orange) et Light Moon (variante claire).",
+  "displayName": "Half-Moon",
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "galleryBanner": {
+    "color": "#0A0A0C",
+    "theme": "dark"
+  },
+  "homepage": "https://github.com/melvindesign/half-moon-theme#readme",
   "keywords": [
     "theme",
     "dark",
     "dark theme",
+    "light",
+    "light theme",
     "dracula",
+    "half-moon",
     "color-theme"
   ],
-  "galleryBanner": {
-    "color": "#0D0D0D",
-    "theme": "dark"
-  },
+  "license": "MIT",
+  "name": "half-moon",
+  "publisher": "melvin",
   "repository": {
     "type": "git",
-    "url": "https://github.com/melvindesign/xaden-theme.git"
+    "url": "https://github.com/melvindesign/half-moon-theme.git"
   },
-  "bugs": {
-    "url": "https://github.com/melvindesign/xaden-theme/issues"
-  },
-  "homepage": "https://github.com/melvindesign/xaden-theme#readme",
-  "contributes": {
-    "themes": [
-      {
-        "label": "Xaden",
-        "uiTheme": "vs-dark",
-        "path": "./themes/xaden-color-theme.json"
-      }
-    ]
-  }
+  "version": "1.0.0"
 }

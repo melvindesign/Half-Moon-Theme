@@ -1,0 +1,46 @@
+// Exemple SCSS — sélecteurs, propriétés, variables, sélecteur parent, pseudo-classes
+$color-orange: #f76b15;
+$color-text: #202020;
+$radius: 8px;
+
+@mixin card($padding: 16px) {
+  padding: $padding;
+  border-radius: $radius;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: $color-text;
+
+  // Sélecteur parent &
+  &.is-sticky {
+    position: sticky;
+    top: 0;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-orange;
+    }
+
+    &.active {
+      font-weight: 600;
+    }
+  }
+}
+
+// Sélecteur d'attribut
+input[type="email"] {
+  @include card(12px);
+
+  &::placeholder {
+    color: rgba($color-text, 0.5);
+  }
+}

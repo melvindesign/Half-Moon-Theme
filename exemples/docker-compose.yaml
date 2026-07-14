@@ -1,0 +1,32 @@
+# Exemple YAML — clés, valeurs, ancres, alias, dates
+version: "3.9"
+
+x-defaults: &defaults
+  restart: unless-stopped
+  networks:
+    - moon-net
+
+services:
+  web:
+    <<: *defaults
+    image: half-moon/web:1.1.0
+    ports:
+      - "8080:80"
+    environment:
+      NODE_ENV: production
+      RELEASE_DATE: 2026-07-14
+    depends_on:
+      - api
+
+  api:
+    <<: *defaults
+    build: ./api
+    command: ["node", "server.js"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      retries: 3
+
+networks:
+  moon-net:
+    driver: bridge
