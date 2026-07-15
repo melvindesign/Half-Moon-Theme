@@ -1,4 +1,8 @@
-# Half-Moon
+<p align="center">
+  <img src="https://i.postimg.cc/NFcLRc2m/icon.png" alt="Half-Moon logo" width="128" height="128">
+</p>
+
+<h1 align="center">Half-Moon</h1>
 
 A pair of themes for Visual Studio Code, derived from [Dracula](https://draculatheme.com),
 with layered backgrounds and a warm orange accent (`#F76B15`).
@@ -12,11 +16,11 @@ with layered backgrounds and a warm orange accent (`#F76B15`).
 
 ### Dark Moon
 
-![Dark Moon](images/dark-moon.png)
+![Dark Moon](https://i.postimg.cc/fyfyKrYC/dark-moon.png)
 
 ### Light Moon
 
-![Light Moon](images/light-moon.png)
+![Light Moon](https://i.postimg.cc/1XrXHjDK/light-moon.png)
 
 ## Installation
 
@@ -26,7 +30,7 @@ with layered backgrounds and a warm orange accent (`#F76B15`).
 2. Create a symbolic link to the VS Code extensions folder:
 
    ```bash
-   ln -s "$(pwd)" ~/.vscode/extensions/melvin.half-moon-1.0.0
+   ln -s "$(pwd)" ~/.vscode/extensions/melvin-design.half-moon-1.0.0
    ```
 
 3. Reload VS Code (`Cmd/Ctrl+Shift+P` → **Developer: Reload Window**).
@@ -40,6 +44,36 @@ vsce package
 ```
 
 Then in VS Code: **Extensions → ... → Install from VSIX...**
+
+## Usage
+
+### Select a theme manually
+
+- **Command palette:** `Cmd/Ctrl+K Cmd/Ctrl+T` (or `Cmd/Ctrl+Shift+P` → **Preferences: Color Theme**),
+  then pick **Dark Moon** or **Light Moon**.
+- **Settings:** add the theme name to your `settings.json`:
+
+  ```json
+  {
+    "workbench.colorTheme": "Dark Moon"
+  }
+  ```
+
+### Switch automatically with the OS (light/dark)
+
+To let VS Code follow your system appearance — **Dark Moon** at night, **Light Moon** in the
+day — enable auto-detection and set the preferred theme for each mode in your `settings.json`:
+
+```json
+{
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Dark Moon",
+  "workbench.preferredLightColorTheme": "Light Moon"
+}
+```
+
+When `window.autoDetectColorScheme` is on, `workbench.colorTheme` is ignored — VS Code uses the
+two `preferred*` themes above depending on whether your OS is in light or dark mode.
 
 ## Palette
 

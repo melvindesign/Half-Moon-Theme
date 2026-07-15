@@ -4,6 +4,9 @@
 node_modules/**
 examples/**
 images/logo.svg
+images/dark-moon.png
+images/light-moon.png
+images/Half-Moon Logo.png
 *.vsix
 .DS_Store
 **/.DS_Store

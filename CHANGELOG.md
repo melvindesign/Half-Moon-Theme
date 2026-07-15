@@ -5,6 +5,15 @@ All notable changes to this theme are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-07-15
+
+### Changed
+
+- New Half-Moon logo used as the extension icon and README header.
+- Publisher id set to `melvin-design`.
+- README: added a **Usage** section (manual selection and OS-driven light/dark auto-switch via `window.autoDetectColorScheme`), and preview images now served from hosted URLs.
+- Slimmed the packaged `.vsix` by excluding the heavy preview images.
+
 ## [1.0.0] - 2026-07-14
 
 ### Added
